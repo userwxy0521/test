@@ -12,7 +12,7 @@ int main(void)
 
     float x_true = 1.0f;
 
-    for (int i = 0; i < 100; i++)
+    for (int i = 0; i < 200; i++)
     {
         x_true += 0.01f;   // 真实值缓慢上升
 
